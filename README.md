@@ -4,7 +4,7 @@ A responsive web dashboard built using React, Vite, and Tailwind CSS. This proje
 
 ## 🚀 Live Demo
 
-[View the deployed dashboard](http://localhost:5173/)  
+[View the deployed dashboard](https://68b43f0adc90502e90855a2b--zymardashboard.netlify.app/)  
 
 ---
 
